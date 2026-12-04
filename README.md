@@ -6,7 +6,18 @@ a React UI and an evaluation harness that measures retrieval and answer quality.
 
 [![CI](https://github.com/crypdev007/1/actions/workflows/ci.yml/badge.svg)](https://github.com/crypdev007/1/actions/workflows/ci.yml)
 
-<!-- Add a screenshot or GIF of the UI here: docs/screenshot.png -->
+![Cited answer with the source passage opened](docs/ui-answer.png)
+
+<details>
+<summary>More: declining a question the documents can't answer</summary>
+
+![Out-of-scope question is declined](docs/ui-refusal.png)
+
+</details>
+
+<sub>Screenshots of the real UI running fully offline (in-memory store, offline providers, no API key). Here the
+answer is extracted from the sources by the offline stand-in; with OpenAI or Anthropic configured the LLM writes
+it, with the same citations and source panel.</sub>
 
 ## Features
 
