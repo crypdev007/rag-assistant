@@ -89,7 +89,9 @@ export default function App() {
     refreshDocs();
   }, []);
 
-  useEffect(() => bottom.current?.scrollIntoView({ behavior: "smooth" }), [messages, busy]);
+  useEffect(() => {
+    bottom.current?.scrollIntoView({ behavior: "smooth" });
+  }, [messages, busy]);
 
   async function ask(q: string) {
     if (!q.trim() || busy) return;
