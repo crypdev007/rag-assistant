@@ -4,7 +4,7 @@ Chat with your documents and get answers that **cite the exact passage they came
 A production-style Retrieval-Augmented Generation stack: FastAPI, Postgres + pgvector, hybrid retrieval,
 a React UI and an evaluation harness that measures retrieval and answer quality.
 
-[![CI](https://github.com/crypdev007/1/actions/workflows/ci.yml/badge.svg)](https://github.com/crypdev007/1/actions/workflows/ci.yml)
+[![CI](https://github.com/crypdev007/rag-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/crypdev007/rag-assistant/actions/workflows/ci.yml)
 
 ![Cited answer with the source passage opened](docs/ui-answer.png)
 
