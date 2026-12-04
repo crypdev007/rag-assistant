@@ -75,7 +75,7 @@ def chunk_text(text: str, size: int = 800, overlap: int = 120) -> list[str]:
             tail = current[-overlap:] if overlap else ""
             if " " in tail and len(tail) == overlap:
                 tail = tail[tail.index(" ") + 1 :]
-            current = f"{tail} {unit}".strip()
+            current = f"{tail}\n\n{unit}".strip()
         else:
             current = f"{current}\n\n{unit}" if current else unit
     if current.strip():
