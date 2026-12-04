@@ -66,7 +66,13 @@ class FakeChatModel:
         # Refuse when even the best sentence covers under 30% of the question's content words.
         if not candidates or candidates[0][0] / len(q_terms) < 0.3:
             return "I couldn't find that in the documents."
-        return " ".join(f"{s} [{sid}]" for _, _, s, sid in candidates[:2])
+        # Overlapping chunks repeat sentences; quote each sentence once.
+        picked: dict[str, str] = {}
+        for _, _, sentence, sid in candidates:
+            picked.setdefault(sentence, sid)
+            if len(picked) == 2:
+                break
+        return " ".join(f"{s} [{sid}]" for s, sid in picked.items())
 
 
 # --- Hosted providers --------------------------------------------------------------------------------
