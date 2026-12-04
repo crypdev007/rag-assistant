@@ -1,0 +1,20 @@
+{"question": "How many vacation days do full-time employees get per year?", "expected_doc": "employee-handbook.md", "expected_keywords": ["25"]}
+{"question": "How long can I work from another country without approval?", "expected_doc": "employee-handbook.md", "expected_keywords": ["60 days"]}
+{"question": "What is the annual learning budget?", "expected_doc": "employee-handbook.md", "expected_keywords": ["2,000"]}
+{"question": "When do salary adjustments take effect?", "expected_doc": "employee-handbook.md", "expected_keywords": ["January 1"]}
+{"question": "How long is parental leave for the primary caregiver?", "expected_doc": "employee-handbook.md", "expected_keywords": ["20 weeks"]}
+{"question": "What is the minimum password length?", "expected_doc": "security-policy.md", "expected_keywords": ["14"]}
+{"question": "Can I use SMS codes for multi-factor authentication?", "expected_doc": "security-policy.md", "expected_keywords": ["not allowed"]}
+{"question": "How long does just-in-time production access last before it expires?", "expected_doc": "security-policy.md", "expected_keywords": ["8 hours"]}
+{"question": "Where do I report a phishing email I clicked?", "expected_doc": "security-policy.md", "expected_keywords": ["#security-incidents"]}
+{"question": "Within how many hours are customers notified about incidents affecting their data?", "expected_doc": "security-policy.md", "expected_keywords": ["72 hours"]}
+{"question": "What is the suction power of the Glide S2 Pro?", "expected_doc": "product-specs.md", "expected_keywords": ["6,000 Pa"]}
+{"question": "Does the Glide S2 support 5 GHz Wi-Fi?", "expected_doc": "product-specs.md", "expected_keywords": ["2.4 GHz"]}
+{"question": "What payload can the Arm One robotic arm lift?", "expected_doc": "product-specs.md", "expected_keywords": ["750 grams"]}
+{"question": "When are firmware updates installed?", "expected_doc": "product-specs.md", "expected_keywords": ["02:00"]}
+{"question": "How long is the warranty on Lumen robots?", "expected_doc": "support-faq.md", "expected_keywords": ["2-year"]}
+{"question": "How many days do I have to return a product bought from the online store?", "expected_doc": "support-faq.md", "expected_keywords": ["30 days"]}
+{"question": "What is the diagnostic fee for out-of-warranty repairs?", "expected_doc": "support-faq.md", "expected_keywords": ["39 USD"]}
+{"question": "How do I fix a wrong map after moving furniture?", "expected_doc": "support-faq.md", "expected_keywords": ["Remap"]}
+{"question": "What is the CEO's favourite programming language?", "expected_doc": null, "expected_keywords": []}
+{"question": "Does Lumen offer a stock option plan for employees?", "expected_doc": null, "expected_keywords": []}
